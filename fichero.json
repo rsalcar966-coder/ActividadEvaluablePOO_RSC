@@ -1,0 +1,16 @@
+{
+    "nombre": "Bastilipo",
+    "num_empleados": 10,
+    "convenios": {
+        "fecha_inicio": "10-10-2025",
+        "fecha_fin": "10-10-2027",
+        "alumnos": {
+            "nombre": "Paco",
+            "apellidos": "Lopez",
+            "fecha_nac": "2000-01-01",
+            "email": "paco@gmail.com",
+            "nota_final": 8
+        },
+        "num_horas": 560
+    }
+}
